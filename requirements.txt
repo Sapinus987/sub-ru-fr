@@ -1,0 +1,12 @@
+faster-whisper
+streamlink
+transformers
+sentencepiece
+sacremoses
+PyQt5
+torch
+torchvision
+torchaudio
+numpy
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
